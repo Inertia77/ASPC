@@ -1,0 +1,30 @@
+{
+  "id": "new_character_id",
+  "display_name": "Character Name",
+  "title": "Character Title",
+  "source_type": "fanwork_or_original",
+  "inspiration_note": "说明灵感来源。公开仓库请避免上传官方素材。",
+  "element": "fire/wind/ice/thunder/physical/other",
+  "role": "attacker/support/defender/controller",
+  "combat_fantasy": "这个角色最核心的战斗幻想。",
+  "keywords": [
+    "keyword_1",
+    "keyword_2"
+  ],
+  "basic_attack": {
+    "name": "Basic Attack Name",
+    "design": "普攻如何转化为小游戏动作。"
+  },
+  "skill": {
+    "name": "Skill Name",
+    "design": "技能如何转化为小游戏动作。"
+  },
+  "ultimate": {
+    "name": "Ultimate Name",
+    "design": "大招如何转化为小游戏动作。"
+  },
+  "passive": {
+    "name": "Passive Name",
+    "design": "被动如何转化为小游戏规则。"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "example_wind_sigil",
+  "display_name": "Astra Gale",
+  "title": "The Windborne Sigil",
+  "source_type": "original_placeholder",
+  "inspiration_note": "用于测试项目结构的原创占位角色，不对应任何官方角色。",
+  "element": "wind",
+  "role": "dash_attacker",
+  "combat_fantasy": "高速移动、短冷却突进、用风刃切开敌群。",
+  "keywords": [
+    "wind",
+    "dash",
+    "afterimage",
+    "blade",
+    "survival"
+  ],
+  "basic_attack": {
+    "name": "Gale Cut",
+    "design": "向面对方向生成短暂斩击框。"
+  },
+  "skill": {
+    "name": "Sigil Dash",
+    "design": "短距离高速冲刺，并在冲刺期间获得短暂无敌。"
+  },
+  "ultimate": {
+    "name": "Astral Tempest",
+    "design": "未来版本：消耗能量释放环形风暴。"
+  },
+  "passive": {
+    "name": "Wind Covenant",
+    "design": "未来版本：连续击杀或完美闪避后提高移动速度。"
+  }
+}

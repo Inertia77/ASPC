@@ -1,0 +1,11 @@
+[project]
+name = "astral-sigil-pixel-covenant"
+version = "0.1.0"
+description = "A lightweight Python/Pygame pixel fan-game prototype lab for transforming gacha character mechanics into playable demos."
+requires-python = ">=3.10"
+dependencies = [
+  "pygame>=2.5.0"
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
